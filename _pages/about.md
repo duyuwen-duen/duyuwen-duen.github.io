@@ -121,7 +121,7 @@ A foreground simulation framework that improves roadside collaborative perceptio
 
 [BigBang: Pursuing Open-Ended Intelligence through Self-Evolving Synthesis of Verifiable Frontier Tasks](https://endlessfrontier.tech/assets/paper.pdf)
 
-**The BigBang Team**
+**The BigBang Team** (Core Contributor)
 
 BigBang-v1 is a 35B-A3B agentic model trained with a self-evolving generator-critic pipeline for verifiable frontier tasks. It leads comparable 35B models across eight benchmarks, scoring **76.5% on BrowseComp**, **50.3% on HLE**, **54.2% on SWE-Bench Pro**, **53.6% on PaperBench (Code-Dev)**, and **46.2% on FrontierScience Research**, with **16K+ Hugging Face downloads**.
 
@@ -141,7 +141,7 @@ BigBang-v1 is a 35B-A3B agentic model trained with a self-evolving generator-cri
 
 [AI4AI at Scale: Building Open-Weight Deep Search Agents](https://xyz-lab.ai/blogs/ai4ai-at-scale/)
 
-**XYZ Team**
+**XYZ Team** (Core Contributor)
 
 XYZ-Aquila-pro achieves strong results across six benchmarks: **84.8%** on **BrowseComp**, **85.1%** on **BrowseComp-ZH**, **92.5%** on **DeepSearchQA**, **53.7%** on **LiveBrowseComp**, **53.3%** on **Humanity's Last Exam**, and **81.2%** on **WideSearch**. The **OpenSeeker data** also provided important support for these capability gains.
 
